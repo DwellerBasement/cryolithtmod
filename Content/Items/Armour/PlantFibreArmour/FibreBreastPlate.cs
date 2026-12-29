@@ -27,6 +27,7 @@ namespace Cryolith.Content.Items.Armour.PlantFibreArmour
         public override void UpdateEquip(Player player)
         {
             player.GetDamage(DamageClass.Summon) += 0.06f;
+
         }
 
         public override void AddRecipes()

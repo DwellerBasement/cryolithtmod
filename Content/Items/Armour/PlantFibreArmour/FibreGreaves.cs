@@ -20,7 +20,7 @@ namespace Cryolith.Content.Items.Armour.PlantFibreArmour
             Item.height = 18;
             Item.value = Item.buyPrice(gold: 1);
             Item.rare = ItemRarityID.Blue;
-            Item.defense = 1;
+            Item.defense = 2;
         }
 
         public override void UpdateEquip(Player player)

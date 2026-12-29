@@ -178,7 +178,7 @@ Items: {
 
 	FibreHelmet: {
 		DisplayName: Fibre Helmet
-		Tooltip: Basic head protection made from woven plants
+		Tooltip: Basic head protection made from woven plants. Set Bonus: 5% extra speed, 7% more summon damage and one max minion
 	}
 
 	Citrinebar: {

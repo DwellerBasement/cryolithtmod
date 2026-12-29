@@ -25,7 +25,7 @@ namespace Cryolith.Content.Items.Armour.AeroArmour
 
         public override void UpdateEquip(Player player)
         {
-            player.moveSpeed += 0.02f;
+            player.moveSpeed += 0.06f;
         }
 
         public override void AddRecipes()
