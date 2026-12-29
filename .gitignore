@@ -1,2 +1,3 @@
-/bin
-/obj
+obj/
+tasks.txt
+bin/.DS_Store

@@ -12,11 +12,11 @@ namespace Cryolith.Content.Items.Weapons.Ranged.AeroSplice
     {
         public override void SetDefaults()
         {
-            Item.damage = 7;
+            Item.damage = 11;
             Item.width = 12;
             Item.height = 28;
-            Item.useAnimation = 29;
-            Item.useTime = 29;
+            Item.useAnimation = 25;
+            Item.useTime = 25;
             Item.useStyle = ItemUseStyleID.Shoot;
             Item.noMelee = true;
             Item.knockBack = 2.5f;

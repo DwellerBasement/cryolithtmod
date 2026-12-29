@@ -1,4 +1,5 @@
 using Cryolith.Content.Items.Materials.ArcheaicCore;
+using Cryolith.Content.Items.Materials.ArcheaicCore;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -12,7 +13,7 @@ namespace Cryolith.Content.Items.Weapons.Melee.Archeon
 	{
 		public override void SetDefaults()
 		{
-			Item.damage = 16;
+			Item.damage = 21;
 			Item.DamageType = DamageClass.Melee;
 			Item.width = 80;
 			Item.height = 80;
@@ -31,7 +32,7 @@ namespace Cryolith.Content.Items.Weapons.Melee.Archeon
 			Recipe recipe = CreateRecipe();
 			recipe.AddIngredient(ItemID.PlatinumBar, 10);
 			recipe.AddIngredient(ItemID.Feather, 5);
-			recipe.AddIngredient(ModContent.ItemType<ArcheaicCore>(), 1);
+			recipe.AddIngredient(ItemID.Feather, 5);
 			recipe.AddTile(TileID.Anvils);
 			recipe.Register();
 		}

@@ -29,13 +29,13 @@ namespace Cryolith.Content.Items.Weapons.Magic.CitriniusStaff
         public override void SetDefaults()
         {
             // Establish Left-Click Defaults
-            Item.damage = 14;
+            Item.damage = 11;
             Item.mana = 7;
             Item.DamageType = DamageClass.Magic;
             Item.width = 54;
             Item.height = 56;
-            Item.useTime = 4;
-            Item.useAnimation = 13;
+            Item.useTime = 3;
+            Item.useAnimation = 11;
             Item.reuseDelay = 14;
             Item.useStyle = ItemUseStyleID.Shoot;
             Item.knockBack = 5f;

@@ -21,7 +21,7 @@ namespace Cryolith.Content.Items.Armour.PlantFibreArmour
             Item.height = 18;
             Item.value = Item.buyPrice(gold: 1);
             Item.rare = ItemRarityID.Blue;
-            Item.defense = 1;
+            Item.defense = 2;
         }
 
         public override bool IsArmorSet(Item head, Item body, Item legs)
@@ -37,7 +37,9 @@ namespace Cryolith.Content.Items.Armour.PlantFibreArmour
         public override void UpdateArmorSet(Player player)
         {
             player.moveSpeed += 0.05f;
-            player.GetDamage(DamageClass.Summon) += 0.03f;
+            player.GetDamage(DamageClass.Summon) += 0.07f;
+            player.maxMinions += 1;
+            player.statDefense += 1;
         }
 
         public override void AddRecipes()

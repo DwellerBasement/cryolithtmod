@@ -2,9 +2,8 @@
 upd 1.1.0
 
 - video
-- push to git / github
+- github
 - skybound and hellsent update
-
 
 
 TBA

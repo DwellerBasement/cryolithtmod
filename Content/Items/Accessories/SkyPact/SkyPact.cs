@@ -3,6 +3,7 @@ using Terraria.ModLoader;
 using Terraria.ID;
 using Cryolith.Content.Items.Accessories.AeolusCharm;
 using Cryolith.Content.Items.Accessories.AccInferno;
+using Cryolith.Content.Items.Accessories.AeroNecklace;
 
 namespace Cryolith.Content.Items.Accessories.SkyPact
 {
@@ -19,26 +20,26 @@ namespace Cryolith.Content.Items.Accessories.SkyPact
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {
-            player.manaCost -= 0.09f; 
-            player.AddBuff(BuffID.Inferno, 3);
+            player.manaCost -= 0.09f;
+            player.AddBuff(BuffID.Inferno, 2);
             player.statManaMax2 += 60;
-            player.lifeRegen += 2;       
-            player.jumpSpeedBoost += 2.3f;     
+            player.lifeRegen += 2;
+            player.jumpSpeedBoost += 2.3f;
             player.GetDamage(DamageClass.Magic) += 0.05f;
-            player.noFallDmg = true;      
-            player.maxRunSpeed *= 1.14f;             
+            player.noFallDmg = true;
+            player.runAcceleration *= 1.30f;
             player.GetJumpState(ExtraJump.BlizzardInABottle).Enable();
+            
+            player.GetModPlayer<AeroSpeedPlayer>().skyPactEquipped = true;
 
-            if (player.statLife < player.statLifeMax2 * 0.25f) 
+            if (player.statLife < player.statLifeMax2 * 0.25f)
             {
-                player.maxRunSpeed *= 0.20f; 
                 player.GetDamage(DamageClass.Magic) += 0.10f;
                 player.GetDamage(DamageClass.Generic) += 0.05f;
-                player.lifeRegen += 6; 
+                player.lifeRegen += 6;
                 player.runAcceleration *= 1.20f;
             }
         }
-
 
         public override void AddRecipes()
         {
